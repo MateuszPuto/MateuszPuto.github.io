@@ -1,0 +1,28 @@
+.sidebar {
+    width: 180px;
+    padding: 30px;
+}
+
+.sidebar > a {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 35px;
+    text-decoration: none;
+    color: #222;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar nav a {
+    color: #666;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.sidebar nav a:hover {
+    color: #111;
+}
